@@ -1,0 +1,4 @@
+La práctica hace al maestro.
+Java es un lenguaje orientado a objetos.
+Aprender programación requiere constancia.
+El éxito es la suma de pequeños esfuerzos.
